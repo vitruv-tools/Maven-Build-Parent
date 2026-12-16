@@ -48,9 +48,12 @@
   <!-- Build Definition -->
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.release>21</maven.compiler.release>
-    <maven.compiler.source>21</maven.compiler.source>
-    <maven.compiler.target>21</maven.compiler.target>
+    <maven.compiler.release>25</maven.compiler.release>
+    <maven.compiler.source>25</maven.compiler.source>
+    <maven.compiler.target>25</maven.compiler.target>
+    <!-- since JDK 23, javac only runs annotation processors (e.g. Lombok) found on the classpath
+    if annotation processing is enabled explicitly -->
+    <maven.compiler.proc>full</maven.compiler.proc>
     <!-- default value, actual value is set by profiles depending on OS -->
     <swt.platform />
   </properties>
